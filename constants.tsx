@@ -13,8 +13,8 @@ export const CONTENT: Record<'en' | 'zh', ContentData> = {
       title: "M.S. in Finance",
       university: "Fudan International School of Finance",
       location: "Shanghai, China",
-      email: "luckyinch@163.com",
-      phone: "+86 1730-174-8509",
+      email: "mew",
+      phone: "mew",
       linkedin: "linkedin.com/in/yelena-ying"
     },
     about: {
@@ -251,8 +251,8 @@ export const CONTENT: Record<'en' | 'zh', ContentData> = {
       title: "金融硕士",
       university: "复旦国际金融学院",
       location: "中国，上海",
-      email: "luckyinch@163.com",
-      phone: "+86 1730-174-8509",
+      email: "mew",
+      phone: "mew",
       linkedin: "linkedin.com/in/yelena-ying"
     },
     about: {
